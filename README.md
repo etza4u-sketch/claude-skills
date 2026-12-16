@@ -246,13 +246,14 @@ Then in Claude Code, use the skill:
 | `data-visualizer` | Data visualization — bar, line, scatter, heatmap, funnel |
 | `report-builder` | Business reports — executive summaries, KPI dashboards |
 
-### 🎨 Design (3 skills)
+### 🎨 Design (4 skills)
 
 | Skill | Description |
 |-------|-------------|
 | `ui-review` | UI/UX review — accessibility, hierarchy, contrast, mobile |
 | `color-palette` | Color palettes — brand colors, CSS vars, WCAG contrast |
 | `component-library` | UI component scaffolder — React/Vue, props, types, stories |
+| `studio-builder` | Hebrew RTL design studio for your brand — templates, editor, PNG export |
 
 ### ⚙️ DevOps (3 skills)
 
