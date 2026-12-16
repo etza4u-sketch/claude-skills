@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "updated": "2026-04-01",
+  "updated": "2026-12-16",
   "skills": [
     {
       "name": "csv-analyzer",
@@ -50,6 +50,13 @@
       "category": "design",
       "tags": ["ui", "ux", "accessibility", "design-review", "wcag"],
       "path": "skills/design/ui-review.md"
+    },
+    {
+      "name": "studio-builder",
+      "description": "Build your own Hebrew RTL Canva-style design studio for your brand",
+      "category": "design",
+      "tags": ["design-system", "canva", "hebrew", "rtl", "branding"],
+      "path": "skills/design/studio-builder.md"
     },
     {
       "name": "api-design",
@@ -1124,8 +1131,8 @@
     },
     {
       "name": "design",
-      "description": "All design skills — UI review, colors, components",
-      "skills": ["color-palette", "component-library", "ui-review"]
+      "description": "All design skills — UI review, colors, components, brand studio",
+      "skills": ["color-palette", "component-library", "ui-review", "studio-builder"]
     },
     {
       "name": "devops",
@@ -1145,7 +1152,7 @@
     {
       "name": "all",
       "description": "Every skill in the catalog",
-      "skills": ["csv-analyzer", "data-visualizer", "report-builder", "sql-generator", "color-palette", "component-library", "ui-review", "api-design", "browser-automation", "code-review", "debug", "docker-setup", "git-cleanup", "github-code-review", "github-multi-repo", "github-project-management", "github-release-management", "github-workflow-automation", "hooks-automation", "pair-programming", "performance-audit", "refactor", "security-scan", "skill-builder", "sparc-methodology", "stream-chain", "tdd-london", "typescript-migrate", "ci-cd-setup", "monitoring-setup", "nginx-config", "code-review-swarm", "github-code-review", "github-modes", "github-swarm", "issue-tracker", "issue-triage", "multi-repo-swarm", "pr-enhance", "pr-manager", "project-board-sync", "release-manager", "release-swarm", "repo-analyze", "repo-architect", "swarm-issue", "swarm-pr", "sync-coordinator", "workflow-automation", "ab-test-setup", "ad-creative", "ai-seo", "analytics-tracking", "churn-prevention", "cold-email", "competitor-alternatives", "competitor-analysis", "content-strategy", "copy-editing", "copywriting", "email-sequence", "form-cro", "free-tool-strategy", "landing-page-cro", "launch-strategy", "lead-magnets", "marketing-ideas", "marketing-psychology", "onboarding-cro", "page-cro", "paid-ads", "paywall-upgrade-cro", "popup-cro", "pricing-strategy", "product-marketing-context", "programmatic-seo", "referral-program", "revops", "sales-enablement", "schema-markup", "seo-audit", "signup-flow-cro", "site-architecture", "social-content", "document-analyzer", "email-writer", "meeting-notes", "ppt-generator", "project-planner", "sparc", "sparc-analyzer", "sparc-architect", "sparc-ask", "sparc-batch-executor", "sparc-code", "sparc-coder", "sparc-debug", "sparc-debugger", "sparc-designer", "sparc-devops", "sparc-docs-writer", "sparc-documenter", "sparc-innovator", "sparc-integration", "sparc-mcp", "sparc-memory-manager", "sparc-modes", "sparc-optimizer", "sparc-orchestrator", "sparc-post-deployment-monitor", "sparc-refinement", "sparc-researcher", "sparc-reviewer", "sparc-security-review", "sparc-spec-pseudocode", "sparc-supabase-admin", "sparc-swarm-coordinator", "sparc-tdd", "sparc-tester", "sparc-tutorial", "sparc-workflow-manager", "system-optimize", "claude-flow-help", "claude-flow-memory", "claude-flow-swarm", "nano-banana", "ads", "ads-apple", "ads-audit", "ads-budget", "ads-competitor", "ads-create", "ads-creative", "ads-dna", "ads-generate", "ads-google", "ads-landing", "ads-linkedin", "ads-meta", "ads-microsoft", "ads-photoshoot", "ads-plan", "ads-tiktok", "ads-youtube", "agentdb-advanced", "agentdb-learning", "agentdb-memory-patterns", "agentdb-optimization", "agentdb-vector-search", "reasoningbank-agentdb", "reasoningbank-intelligence", "swarm-advanced", "swarm-orchestration", "verification-quality"]
+      "skills": ["csv-analyzer", "data-visualizer", "report-builder", "sql-generator", "color-palette", "component-library", "ui-review", "studio-builder", "api-design", "browser-automation", "code-review", "debug", "docker-setup", "git-cleanup", "github-code-review", "github-multi-repo", "github-project-management", "github-release-management", "github-workflow-automation", "hooks-automation", "pair-programming", "performance-audit", "refactor", "security-scan", "skill-builder", "sparc-methodology", "stream-chain", "tdd-london", "typescript-migrate", "ci-cd-setup", "monitoring-setup", "nginx-config", "code-review-swarm", "github-code-review", "github-modes", "github-swarm", "issue-tracker", "issue-triage", "multi-repo-swarm", "pr-enhance", "pr-manager", "project-board-sync", "release-manager", "release-swarm", "repo-analyze", "repo-architect", "swarm-issue", "swarm-pr", "sync-coordinator", "workflow-automation", "ab-test-setup", "ad-creative", "ai-seo", "analytics-tracking", "churn-prevention", "cold-email", "competitor-alternatives", "competitor-analysis", "content-strategy", "copy-editing", "copywriting", "email-sequence", "form-cro", "free-tool-strategy", "landing-page-cro", "launch-strategy", "lead-magnets", "marketing-ideas", "marketing-psychology", "onboarding-cro", "page-cro", "paid-ads", "paywall-upgrade-cro", "popup-cro", "pricing-strategy", "product-marketing-context", "programmatic-seo", "referral-program", "revops", "sales-enablement", "schema-markup", "seo-audit", "signup-flow-cro", "site-architecture", "social-content", "document-analyzer", "email-writer", "meeting-notes", "ppt-generator", "project-planner", "sparc", "sparc-analyzer", "sparc-architect", "sparc-ask", "sparc-batch-executor", "sparc-code", "sparc-coder", "sparc-debug", "sparc-debugger", "sparc-designer", "sparc-devops", "sparc-docs-writer", "sparc-documenter", "sparc-innovator", "sparc-integration", "sparc-mcp", "sparc-memory-manager", "sparc-modes", "sparc-optimizer", "sparc-orchestrator", "sparc-post-deployment-monitor", "sparc-refinement", "sparc-researcher", "sparc-reviewer", "sparc-security-review", "sparc-spec-pseudocode", "sparc-supabase-admin", "sparc-swarm-coordinator", "sparc-tdd", "sparc-tester", "sparc-tutorial", "sparc-workflow-manager", "system-optimize", "claude-flow-help", "claude-flow-memory", "claude-flow-swarm", "nano-banana", "ads", "ads-apple", "ads-audit", "ads-budget", "ads-competitor", "ads-create", "ads-creative", "ads-dna", "ads-generate", "ads-google", "ads-landing", "ads-linkedin", "ads-meta", "ads-microsoft", "ads-photoshoot", "ads-plan", "ads-tiktok", "ads-youtube", "agentdb-advanced", "agentdb-learning", "agentdb-memory-patterns", "agentdb-optimization", "agentdb-vector-search", "reasoningbank-agentdb", "reasoningbank-intelligence", "swarm-advanced", "swarm-orchestration", "verification-quality"]
     }
   ]
 }
