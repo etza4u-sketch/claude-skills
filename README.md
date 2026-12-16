@@ -299,7 +299,7 @@ Don't want to use the CLI? Just copy the files:
 
 ```bash
 # Clone the repo
-git clone https://github.com/asinadarsh/claude-skills.git
+git clone https://github.com/etza4u-sketch/claude-skills.git
 
 # Copy the skills you want
 cp claude-skills/skills/marketing/seo-audit.md ~/.claude/commands/
@@ -308,7 +308,7 @@ cp claude-skills/skills/marketing/seo-audit.md ~/.claude/commands/
 Or download individual files:
 ```bash
 curl -o ~/.claude/commands/seo-audit.md \
-  https://raw.githubusercontent.com/asinadarsh/claude-skills/main/skills/marketing/seo-audit.md
+  https://raw.githubusercontent.com/etza4u-sketch/claude-skills/master/skills/marketing/seo-audit.md
 ```
 
 ---

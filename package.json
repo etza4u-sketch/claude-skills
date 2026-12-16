@@ -22,9 +22,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/asinadarsh/claude-skills"
+    "url": "https://github.com/etza4u-sketch/claude-skills"
   },
-  "homepage": "https://github.com/asinadarsh/claude-skills#readme",
+  "homepage": "https://github.com/etza4u-sketch/claude-skills#readme",
   "engines": {
     "node": ">=14"
   }
