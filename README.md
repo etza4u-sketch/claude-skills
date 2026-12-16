@@ -3,13 +3,13 @@
 > **154+ plug-and-play skills for Claude Code. Install in one command.**
 
 ```bash
-npx claude-skills install seo-audit
+npx claude-skills-he install seo-audit
 ```
 
 Or install an entire pack:
 
 ```bash
-npx claude-skills install-pack marketing
+npx claude-skills-he install-pack marketing
 ```
 
 ---
@@ -24,22 +24,22 @@ Think of it as **an app store for Claude Code**.
 
 ```bash
 # Install a single skill
-npx claude-skills install code-review
+npx claude-skills-he install code-review
 
 # Install all marketing skills (35 skills)
-npx claude-skills install-pack marketing
+npx claude-skills-he install-pack marketing
 
 # Install all advertising skills (18 skills)
-npx claude-skills install-pack advertising
+npx claude-skills-he install-pack advertising
 
 # Install everything (154+ skills)
-npx claude-skills install-pack all
+npx claude-skills-he install-pack all
 
 # Browse available skills
-npx claude-skills list
+npx claude-skills-he list
 
 # Search
-npx claude-skills search "seo"
+npx claude-skills-he search "seo"
 ```
 
 Then in Claude Code, use the skill:
@@ -277,19 +277,19 @@ Install multiple skills at once:
 
 | Pack | Skills | Command |
 |------|--------|---------|
-| `advertising` | 18 advertising skills | `npx claude-skills install-pack advertising` |
-| `ai-agents` | 10 AI agent skills | `npx claude-skills install-pack ai-agents` |
-| `development` | 21 dev skills | `npx claude-skills install-pack development` |
-| `github` | 18 GitHub skills | `npx claude-skills install-pack github` |
-| `marketing` | 35 marketing skills | `npx claude-skills install-pack marketing` |
-| `sparc` | 32 SPARC skills | `npx claude-skills install-pack sparc` |
-| `productivity` | 5 productivity skills | `npx claude-skills install-pack productivity` |
-| `data` | 4 data analysis skills | `npx claude-skills install-pack data` |
-| `design` | 3 design skills | `npx claude-skills install-pack design` |
-| `devops` | 3 devops skills | `npx claude-skills install-pack devops` |
-| `tools` | 4 utility tools | `npx claude-skills install-pack tools` |
-| `system` | 1 system skill | `npx claude-skills install-pack system` |
-| `all` | All 154+ skills | `npx claude-skills install-pack all` |
+| `advertising` | 18 advertising skills | `npx claude-skills-he install-pack advertising` |
+| `ai-agents` | 10 AI agent skills | `npx claude-skills-he install-pack ai-agents` |
+| `development` | 21 dev skills | `npx claude-skills-he install-pack development` |
+| `github` | 18 GitHub skills | `npx claude-skills-he install-pack github` |
+| `marketing` | 35 marketing skills | `npx claude-skills-he install-pack marketing` |
+| `sparc` | 32 SPARC skills | `npx claude-skills-he install-pack sparc` |
+| `productivity` | 5 productivity skills | `npx claude-skills-he install-pack productivity` |
+| `data` | 4 data analysis skills | `npx claude-skills-he install-pack data` |
+| `design` | 4 design skills | `npx claude-skills-he install-pack design` |
+| `devops` | 3 devops skills | `npx claude-skills-he install-pack devops` |
+| `tools` | 4 utility tools | `npx claude-skills-he install-pack tools` |
+| `system` | 1 system skill | `npx claude-skills-he install-pack system` |
+| `all` | All 154+ skills | `npx claude-skills-he install-pack all` |
 
 ---
 
@@ -353,7 +353,7 @@ A: `~/.claude/commands/` — Claude Code's slash command directory.
 A: These are designed for Claude Code (CLI/IDE). They won't work in Claude.ai chat.
 
 **Q: How do I uninstall a skill?**
-A: `npx claude-skills uninstall <name>` or delete the file from `~/.claude/commands/`.
+A: `npx claude-skills-he uninstall <name>` or delete the file from `~/.claude/commands/`.
 
 **Q: Can I modify installed skills?**
 A: Yes! They're just markdown files. Edit them however you want.
