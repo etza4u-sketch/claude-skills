@@ -52,7 +52,7 @@ async function loadCatalog() {
 async function installSkill(catalog, name) {
   const skill = catalog.skills.find(s => s.name === name);
   if (!skill) {
-    error(`Skill "${name}" not found. Run 'claude-skills list' to see available skills.`);
+    error(`Skill "${name}" not found. Run 'claude-skills-he list' to see available skills.`);
     return false;
   }
 
@@ -116,8 +116,8 @@ function listSkills(catalog, category) {
     log("");
   }
 
-  log(`${c.dim}Install: npx claude-skills install <name>${c.r}`);
-  log(`${c.dim}Packs:   npx claude-skills install-pack <pack-name>${c.r}\n`);
+  log(`${c.dim}Install: npx claude-skills-he install <name>${c.r}`);
+  log(`${c.dim}Packs:   npx claude-skills-he install-pack <pack-name>${c.r}\n`);
 
   if (!category) {
     log(`${c.bold}Available Packs:${c.r}`);
@@ -144,7 +144,7 @@ function searchSkills(catalog, query) {
   results.forEach(s => {
     log(`  ${c.green}${s.name.padEnd(28)}${c.r} ${c.dim}[${s.category}]${c.r} ${s.description}`);
   });
-  log(`\n${c.dim}Install: npx claude-skills install <name>${c.r}\n`);
+  log(`\n${c.dim}Install: npx claude-skills-he install <name>${c.r}\n`);
 }
 
 // ── Uninstall ──
@@ -173,13 +173,13 @@ async function main() {
 
   if (!cmd || cmd === "help" || cmd === "--help") {
     log(`${c.bold}Usage:${c.r}`);
-    log(`  ${c.cyan}npx claude-skills list${c.r}                    List all skills`);
-    log(`  ${c.cyan}npx claude-skills list <category>${c.r}         List skills in category`);
-    log(`  ${c.cyan}npx claude-skills search <query>${c.r}          Search skills`);
-    log(`  ${c.cyan}npx claude-skills install <name>${c.r}          Install a skill`);
-    log(`  ${c.cyan}npx claude-skills install-pack <pack>${c.r}     Install a skill pack`);
-    log(`  ${c.cyan}npx claude-skills uninstall <name>${c.r}        Remove a skill`);
-    log(`  ${c.cyan}npx claude-skills info <name>${c.r}             Show skill details`);
+    log(`  ${c.cyan}npx claude-skills-he list${c.r}                    List all skills`);
+    log(`  ${c.cyan}npx claude-skills-he list <category>${c.r}         List skills in category`);
+    log(`  ${c.cyan}npx claude-skills-he search <query>${c.r}          Search skills`);
+    log(`  ${c.cyan}npx claude-skills-he install <name>${c.r}          Install a skill`);
+    log(`  ${c.cyan}npx claude-skills-he install-pack <pack>${c.r}     Install a skill pack`);
+    log(`  ${c.cyan}npx claude-skills-he uninstall <name>${c.r}        Remove a skill`);
+    log(`  ${c.cyan}npx claude-skills-he info <name>${c.r}             Show skill details`);
     log("");
     return;
   }
@@ -194,22 +194,22 @@ async function main() {
         break;
       case "search":
       case "find":
-        if (!target) { error("Usage: claude-skills search <query>"); break; }
+        if (!target) { error("Usage: claude-skills-he search <query>"); break; }
         searchSkills(catalog, target);
         break;
       case "install":
       case "add":
-        if (!target) { error("Usage: claude-skills install <name>"); break; }
+        if (!target) { error("Usage: claude-skills-he install <name>"); break; }
         await installSkill(catalog, target);
         break;
       case "install-pack":
       case "pack":
-        if (!target) { error("Usage: claude-skills install-pack <pack-name>"); break; }
+        if (!target) { error("Usage: claude-skills-he install-pack <pack-name>"); break; }
         await installPack(catalog, target);
         break;
       case "uninstall":
       case "remove":
-        if (!target) { error("Usage: claude-skills uninstall <name>"); break; }
+        if (!target) { error("Usage: claude-skills-he uninstall <name>"); break; }
         uninstallSkill(catalog, target);
         break;
       case "info":
@@ -220,10 +220,10 @@ async function main() {
         log(`  Category:  ${skill.category}`);
         log(`  Tags:      ${skill.tags.join(", ")}`);
         log(`  Path:      ${skill.path}`);
-        log(`\n${c.dim}Install: npx claude-skills install ${skill.name}${c.r}\n`);
+        log(`\n${c.dim}Install: npx claude-skills-he install ${skill.name}${c.r}\n`);
         break;
       default:
-        error(`Unknown command: ${cmd}. Run 'claude-skills help' for usage.`);
+        error(`Unknown command: ${cmd}. Run 'claude-skills-he help' for usage.`);
     }
   } catch (e) {
     error(`Failed: ${e.message}`);
