@@ -5,8 +5,8 @@ const fs = require("fs");
 const path = require("path");
 const { execSync } = require("child_process");
 
-const REPO = "asinadarsh/claude-skills";
-const BRANCH = "main";
+const REPO = "etza4u-sketch/claude-skills";
+const BRANCH = "master";
 const BASE_URL = `https://raw.githubusercontent.com/${REPO}/${BRANCH}`;
 const CATALOG_URL = `${BASE_URL}/catalog.json`;
 
